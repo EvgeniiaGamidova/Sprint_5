@@ -1,0 +1,68 @@
+# === Системные файлы (macOS / Windows / Linux) ===
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+desktop.ini
+*~
+
+# === IDE и редакторы ===
+.idea/
+.vscode/
+*.swp
+*.swo
+*.iml
+
+# === Переменные окружения и секреты (пароли, токены, ключи) ===
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+
+# === Драйверы и браузеры ===
+chromedriver*
+geckodriver*
+msedgedriver*
+WebDriver/
+.wdm/
+
+# === Отчеты, логи, скриншоты и артефакты тестов ===
+allure-results/
+allure-report/
+test-results/
+playwright-report/
+reports/
+screenshots/
+videos/
+traces/
+*.log
+geckodriver.log
+chromedriver.log
+
+# === Python (Pytest, виртуальное окружение, кэш) ===
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+.coverage
+htmlcov/
+.tox/
+
+# === Java / Maven / Gradle ===
+target/
+build/
+.gradle/
+out/
+*.jar
+*.war
+
+# === JavaScript / TypeScript (Node, Playwright, WebdriverIO, Cypress) ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
