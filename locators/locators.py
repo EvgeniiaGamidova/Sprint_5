@@ -9,24 +9,23 @@ class MainPageLocators:
     ORDER_BUTTON_XPATH = (By.XPATH, ".//button[text()='Оформить заказ']")
 
     # Кнопка "Личный кабинет" на главной странице
-    PERSONAL_ACCOUNT_BUTTON_XPATH = (
-        By.XPATH, '//*[@id="root"]/div/header/nav/a')
+    PERSONAL_ACCOUNT_BUTTON_XPATH = (By.XPATH, "//a[@href='/account']")
 
     # Кнопка "Конструктор" на главной странице
     CONSTRUCTOR_BUTTON_XPATH = (
-        By.XPATH, '//*[@id="root"]/div/header/nav/ul/li[1]/a')
+        By.XPATH, "//a[@href='/'][.//p[normalize-space()='Конструктор']]")
 
     # Логотип
-    LOGO_XPATH = (By.XPATH, '//*[@id="root"]/div/header/nav/div/a')
+    LOGO_XPATH = (By.XPATH, "//a[@href='/' and not(.//p)]")
 
     # Заголовок "Соберите бургер" на главной странице
     HEADING_CONSTRUCTOR_XPATH = (
-        By.XPATH, '//*[@id="root"]/div/main/section[1]/h1')
+        By.XPATH, "//h1[normalize-space()='Соберите бургер']")
 
 
 class LoginPageLocators:
 
-    # Ссылка "Зарегистрироваться" на странице логина
+    # Ссылка "Восстановить пароль" на странице логина
     AUTH_LINK_CLASS_NAME = (By.CLASS_NAME, 'Auth_link__1fOlj')
 
     # Заголовок "Вход" на странице логина
@@ -44,7 +43,7 @@ class LoginPageLocators:
 
     # Ссылка "Зарегистрироваться" на странице логина
     LINK_FORGOT_PASS_XPATH = (
-        By.XPATH, '//*[@id="root"]/div/main/div/div/p[2]/a')
+        By.XPATH, "//a[@href='/forgot-password']")
 
 
 class RegisterPageLocators:
@@ -70,28 +69,38 @@ class RegisterPageLocators:
         By.XPATH, ".//p[text()='Некорректный пароль']")
 
     # Ссылка "Войти" на странице регистрации
-    LOGIN_LINK_XPATH = (By.XPATH, '//*[@id="root"]/div/main/div/div/p/a')
+    LOGIN_LINK_XPATH = (By.XPATH, "//a[@href='/login']")
 
 
 class ForgotPassPageLocators:
     # Ссылка "Войти" на странице восстановления пароля
     LOGIN_LINK_FROM_FORGOT__PASS_XPATH = (
-        By.XPATH, '//*[@id="root"]/div/main/div/div/p/a')
+        By.XPATH, "//a[@href='/login']")
 
-    #  Заголовок "Восстановление пароля" на странице регистрации
-    HEADING_FORGOT_XPATH = (By.XPATH, '//*[@id="root"]/div/main/div/h2')
+    # Заголовок "Восстановление пароля" на странице восстановления пароля
+    HEADING_FORGOT_XPATH = (
+        By.XPATH, "//h2[normalize-space()='Восстановление пароля']")
 
 
 class PersonalAccPassPageLocators:
     # Кнопка "Выйти" в личном кабинете
     LOGOUT_BUTTON_XPATH = (
-        By.XPATH, '//*[@id="root"]/div/main/div/nav/ul/li[3]/button')
+        By.XPATH,
+        "//button[contains(@class, 'Account_button__') and normalize-space()='Выход']")
 
 
 class ConstructorPageLocators:
+    # Вкладка «Булки» в конструкторе
     BUNS_SECTION_XPATH = (
-        By.XPATH, '//*[@id="root"]/div/main/section[1]/div[1]/div[1]')
+        By.XPATH,
+        "//div[contains(@class, 'tab_tab__')][.//span[normalize-space()='Булки']]")
+
+    # Вкладка «Соусы» в конструкторе
     SAUSES_SECTION_XPATH = (
-        By.XPATH, '//*[@id="root"]/div/main/section[1]/div[1]/div[2]')
+        By.XPATH,
+        "//div[contains(@class, 'tab_tab__')][.//span[normalize-space()='Соусы']]")
+
+    # Вкладка «Начинки» в конструкторе
     FILLINGS_SECTION_XPATH = (
-        By.XPATH, '//*[@id="root"]/div/main/section[1]/div[1]/div[3]')
+        By.XPATH,
+        "//div[contains(@class, 'tab_tab__')][.//span[normalize-space()='Начинки']]")
